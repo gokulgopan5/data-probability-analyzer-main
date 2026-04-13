@@ -67,7 +67,7 @@ DataAnalyzerApp/
 
 1️1) Clone the repository
 
-git clone https://github.com/yourusername/data-probability-analyzer.git
+git clone https://github.com/yourusername/data-probability-analyzer-main.git
 cd data-probability-analyzer
 
 
